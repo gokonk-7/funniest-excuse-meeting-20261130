@@ -1,5 +1,9 @@
 # The Funniest Excuse for Skipping a Meeting
 
+[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Status: entry ready](https://img.shields.io/badge/status-entry%20ready-brightgreen)](https://github.com/gokonk-7/funniest-excuse-meeting-20261130)
+
 make.fun bounty entry: [The Funniest Excuse for Skipping a Meeting](https://make.fun/bounty/u-aldy998-the-funniest-excuse-for-skipping-a-meeting-b02ac334)
 
 ## The line
@@ -12,7 +16,7 @@ make.fun bounty entry: [The Funniest Excuse for Skipping a Meeting](https://make
 
 A calendar double-booking with yourself. Everyone has been double-booked, and everyone has blocked focus time on their own calendar — so the excuse is absurd, but it sounds exactly like something a real person would text to get out of a meeting. The twist is the loyalty: you can't let either of you down. No traffic, no sickness, no dead Wi-Fi, no cat: the meeting itself is the conflict, and you are the other attendee.
 
-## How to run
+## Run
 
 ```bash
 python3 main.py
@@ -25,3 +29,7 @@ OUTPUT_DIR=/tmp/funniest-excuse-out python3 main.py
 ```
 
 No network access needed. Runs in well under a second.
+
+---
+
+Made for [make.fun](https://make.fun/?ref=sqj6a0rx) — try it with my referral: https://make.fun/?ref=sqj6a0rx
